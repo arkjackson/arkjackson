@@ -56,7 +56,7 @@
 
 | Project Name                                      | Duration             | GitHub Link          |
 |--------------------------------------------------|----------------------|----------------------|
-| LLM-Powered Daily Investment Reporting for Asset Management | — | [Link!](https://github.com/arkjackson/ai-investment-report) |
+| LLM-Powered Daily Investment Reporting for Asset Management | Dec.2026 - | [Link!](https://github.com/arkjackson/ai-investment-report) |
 |Tense-Aware Sentiment Stock Forecasting |  Dec. 2025 - Jan. 2026 | [Link!](https://github.com/arkjackson/tense-aware-sentiment-forecasting)  |
 | Statistical Analysis of Intraday Price Persistence                    | Oct. 2025 - Nov. 2025 | [Link!](https://github.com/arkjackson/intraday-momentum-stat)               |
 | Natural Gas Price Prediction                    | May. 2025  | [Link!](https://github.com/arkjackson/Natural-Gas-Price-Prediction)               |
