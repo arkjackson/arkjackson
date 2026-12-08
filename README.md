@@ -15,10 +15,6 @@
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-%23111F68.svg?style=for-the-badge&logo=yolo&logoColor=white)
 
-\- **Financial API**
-
-![KIS](https://img.shields.io/badge/KIS%20Open%20API-0057D2?style=for-the-badge&logoColor=white) ![Kiwoom](https://img.shields.io/badge/Kiwoom%20OpenAPI+-FF4B4B?style=for-the-badge&logoColor=white)
-
 \- **Database**
 
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
